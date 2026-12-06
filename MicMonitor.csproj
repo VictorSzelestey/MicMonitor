@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>MicMonitor</AssemblyName>
+    <RootNamespace>MicMonitorToggle</RootNamespace>
+    <Product>Mic Monitor</Product>
+    <Description>Glass themed Windows microphone monitoring utility</Description>
+    <ApplicationIcon>MicMonitor.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="soft-glass.wav" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

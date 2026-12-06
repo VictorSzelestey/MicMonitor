@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+publish/
+publish-*/
+*.pdb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
